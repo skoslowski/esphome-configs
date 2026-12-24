@@ -3,4 +3,5 @@ substitutions:
   friendly_name: "Outside Light"
   light_name: "Balcony"
 
-<<: !include includes/light-switch.yaml
+packages:
+  - !include includes/light-switch.yaml

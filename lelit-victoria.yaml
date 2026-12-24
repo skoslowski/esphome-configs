@@ -2,7 +2,8 @@ substitutions:
   name: "lelit-victoria"
   friendly_name: "Lelit Victoria"
 
-<<: !include includes/sonoff-basic.yaml
+packages:
+  - !include includes/sonoff-basic.yaml
 
 one_wire:
   - platform: gpio

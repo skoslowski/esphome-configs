@@ -3,10 +3,4 @@ substitutions:
   friendly_name: "Bedroom Fan"
 
 packages:
-  ifan03: !include includes/sonoff-ifan03.yaml
-
-api:
-  password: ''
-  encryption:
-    key: !secret api_encryption_key
-  reboot_timeout: 0s  # 15min
+  - !include includes/sonoff-ifan03.yaml

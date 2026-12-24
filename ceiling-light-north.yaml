@@ -3,4 +3,5 @@ substitutions:
   friendly_name: "Ceiling Light North"
   light_name: "Ceiling North"
 
-<<: !include includes/light-switch.yaml
+packages:
+  - !include includes/light-switch.yaml

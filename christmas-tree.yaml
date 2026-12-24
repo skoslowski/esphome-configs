@@ -3,8 +3,8 @@ substitutions:
   friendly_name: "Christmas Tree"
   light_name: "Christmas Tree"
 
-<<: !include includes/light-switch.yaml
-
+packages:
+  - !include includes/light-switch.yaml
 
 binary_sensor:
   - platform: gpio
